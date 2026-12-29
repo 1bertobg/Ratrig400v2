@@ -12,7 +12,7 @@
             "current_map": "T1",
             "load": false,
             "prep": false,
-            "selector": false,
+            "selector": true,
             "tool_loaded": false,
             "loaded_to_hub": false,
             "material": "",
